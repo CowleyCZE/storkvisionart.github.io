@@ -1,3 +1,9 @@
+> **Stav: pozastavená landing page pro schválení Etsy API** (audit
+> 26. 12. 2026). Stav schválení Etsy API se z repozitáře ani stránky
+> ověřit nedá – ověření v Etsy Developer Portal je blokátor vlastníka
+> (WEB-01), datum ověření se sem zapíše po něm. Souvislost s aplikací:
+> repozitář `EtsyBrowser`. Pravidla úprav: [AGENTS.md](AGENTS.md).
+
 
 # StorkVision Art Manager
 
